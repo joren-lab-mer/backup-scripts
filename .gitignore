@@ -1,0 +1,9 @@
+# local ignores - joren-lab-mer
+.direnv/
+.DS_Store
+.env.local
+*.log
+dist/
+*.swp
+*.tar.gz
+.env
